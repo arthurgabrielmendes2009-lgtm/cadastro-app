@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Cadastro de Usuário</h1>
+    <p>Salvar Nome, E-mail, CPF e senha no MySQL com validação.</p>
+
+    <form id="form" action="/register" method="POST">
+      <label>Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Ex: Neymar da Silva Santos Junior" required>
+
+      <label>Email</label>
+      <input type="email" id="email" name="email" placeholder="Ex: neymar@gmail.com" required>
+
+      <label>CPF</label>
+      <input type="text" id="cpf" name="cpf" placeholder="Ex: 123.456.789-00" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}">
+
+      <label>Senha</label>
+      <input type="password" id="senha" name="senha" placeholder="Min 8, com letras e números" required>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="msg" class="msg" style="display:none;"></div>
+    <ul id="regras"></ul>
+
+    <!-- Link para perfil -->
+    <p><a href="perfil.html">Ver Perfil</a></p>
+  </main>
+
+  <script src="/function.js"></script>
+</body>
+</html>
